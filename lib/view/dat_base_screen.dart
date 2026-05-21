@@ -1,6 +1,7 @@
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:youtub_mvvm_mvc/export.dart';
 
+// ignore: must_be_immutable
 class DatBaseScreen extends StatelessWidget {
   DatBaseScreen({
     super.key,
