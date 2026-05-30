@@ -1,6 +1,7 @@
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:youtub_mvvm_mvc/res/color/colors.dart';
 import 'package:youtub_mvvm_mvc/util/utils.dart';
+import 'package:youtub_mvvm_mvc/util/widget/custom_button.dart';
 import 'package:youtub_mvvm_mvc/view/dat_base_screen.dart';
 import 'package:youtub_mvvm_mvc/view_model/login_contreller/login_controller.dart';
 
@@ -66,13 +67,12 @@ class _LoginScreenState extends State<LoginScreen> {
                 ),
               ),
               const SizedBox(height: 16),
-              SizedBox(
-                width: double.infinity,
-                child: ElevatedButton(
-                  onPressed: onTapSubmitted,
-                  child: const Text('Submitted'),
-                ),
+
+              CustomButton(
+                onTap: () {},
+                text: 'Login',
               ),
+
               SizedBox(height: MediaQuery.of(context).size.height * 0.08),
               ElevatedButton(
                 onPressed: () async {
@@ -140,10 +140,8 @@ class _LoginScreenState extends State<LoginScreen> {
                     context,
                     MaterialPageRoute(
                       builder: (context) => DatBaseScreen(
-                        emailText:
-                            loginMV.emailController.value.text,
-                        passwordText:
-                            loginMV.passwordController.value.text,
+                        emailText: loginMV.emailController.value.text,
+                        passwordText: loginMV.passwordController.value.text,
                       ),
                     ),
                   );
